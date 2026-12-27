@@ -12,6 +12,10 @@ System-wide sound enhancer for Windows 11. Works with the headphones or speakers
 
 ## English
 
+**Watch the demo on YouTube (1:42)**
+
+[![Watch the ClearTone - EN demo on YouTube](docs/demo-en.png)](https://youtu.be/EBe_xL-DAEc)
+
 ![ClearTone - EN, Simple view](docs/simple-en.png)
 
 - **Simple view:** five sliders and a 10-band equalizer. **Advanced view:** all effects and a 96-band equalizer.
@@ -37,6 +41,10 @@ System-wide sound enhancer for Windows 11. Works with the headphones or speakers
 ![Sound per program](docs/programs-en.png)
 
 ## ภาษาไทย
+
+**ดูคลิปตัวอย่างบน YouTube (1:42 นาที)**
+
+[![ดูคลิปตัวอย่าง ClearTone - TH บน YouTube](docs/demo-th.png)](https://youtu.be/Y1U1mnxBI10)
 
 ![ClearTone - TH แบบง่าย](docs/simple-th.png)
 
