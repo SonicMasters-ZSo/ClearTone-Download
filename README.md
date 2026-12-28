@@ -36,6 +36,7 @@ System-wide sound enhancer for Windows 11. Works with the headphones or speakers
 - While it runs, the Windows volume mixer shows other programs near 0. Their volume comes back when you stop or exit.
 - It adds a delay of about 0.05 to 0.1 seconds, so it does not suit live music making or rhythm games.
 - Some programs and games do not allow their sound to be captured. They play as usual.
+- Windows does not let other programs read the sound of calls, for example in Microsoft Teams. You hear the call as usual, without effects.
 - Sound is processed on your computer only. Nothing is recorded or sent, and the program does not use the internet.
 
 ![Sound per program](docs/programs-en.png)
@@ -66,6 +67,7 @@ System-wide sound enhancer for Windows 11. Works with the headphones or speakers
 - ระหว่างทำงาน ตัวปรับระดับเสียงของ Windows จะแสดงโปรแกรมอื่นเกือบ 0 ค่าเดิมจะกลับมาเมื่อหยุดหรือออก
 - เสียงช้าลงราว 0.05 ถึง 0.1 วินาที จึงไม่เหมาะกับการเล่นดนตรีสดหรือเกมจับจังหวะ
 - โปรแกรมหรือเกมบางตัวไม่ยอมให้รับเสียง ตัวนั้นจะเล่นเสียงเดิม
+- Windows ไม่ให้โปรแกรมอื่นอ่านเสียงสายโทร เช่น Microsoft Teams คุณยังได้ยินเสียงสายตามปกติ แต่ไม่ถูกแต่งเสียง
 - เสียงถูกแต่งในเครื่องของคุณเท่านั้น ไม่บันทึก ไม่ส่งออก และโปรแกรมไม่ใช้อินเทอร์เน็ต
 
 ![แยกเสียงแต่ละโปรแกรม](docs/programs-th.png)
